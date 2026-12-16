@@ -1,0 +1,11 @@
+{"schema": {"name": "str", "price": "price", "url": "url", "stock": "int"},
+ "monday": [
+  {"sku": "A1", "name": "Trail shoe", "price": "$120.00", "url": "https://shop.example/a1", "stock": "14"},
+  {"sku": "B2", "name": "Rain shell", "price": "$89.00", "url": "https://shop.example/b2", "stock": "3"},
+  {"sku": "C3", "name": "Wool sock", "price": "$18.00", "url": "https://shop.example/c3", "stock": "120"},
+  {"sku": "D4", "name": "Headlamp", "price": "$45.00", "url": "https://shop.example/d4", "stock": "0"}],
+ "tuesday": [
+  {"sku": "A1", "name": "Trail shoe", "price": "Add to cart", "url": "https://shop.example/a1", "stock": ""},
+  {"sku": "B2", "name": "Rain shell", "price": "Add to cart", "url": "https://shop.example/b2", "stock": ""},
+  {"sku": "C3", "name": "Wool sock", "price": "$16.00", "url": "https://shop.example/c3", "stock": "118"},
+  {"sku": "D4", "name": "Headlamp", "price": "Add to cart", "url": "https://shop.example/d4", "stock": ""}]}
